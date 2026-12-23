@@ -2,7 +2,7 @@
 
 一个 **Obsidian 桌面插件**：在 Obsidian 内运行`OpenAI-compatible` 观测网关，让 Eventide Quill 的 DeepSeek 请求经过它，采集 Context Cache 命中，并定位每轮第一个发生变化的前缀消息。
 
-它只观测和转发，**不修改 prompt、不重排消息、不代替 Eventide 修复缓存问题**。DSH 不是运行时依赖。
+它只观测和转发，**不修改 prompt、不重排消息、不代替 Eventide 修复缓存问题**。
 
 
 ## 功能
