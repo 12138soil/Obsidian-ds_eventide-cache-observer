@@ -1,0 +1,6 @@
+{
+  "port": 17321,
+  "upstreamBaseUrl": "https://api.deepseek.com",
+  "historyLimit": 500,
+  "autoStart": true
+}

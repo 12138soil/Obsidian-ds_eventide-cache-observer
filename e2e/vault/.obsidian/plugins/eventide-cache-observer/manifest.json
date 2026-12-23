@@ -1,0 +1,9 @@
+{
+  "id": "eventide-cache-observer",
+  "name": "Eventide Cache Observer",
+  "version": "0.1.0",
+  "minAppVersion": "1.13.0",
+  "description": "Observe DeepSeek context-cache hits from Eventide Quill through a local OpenAI-compatible gateway.",
+  "author": "dsh-modle",
+  "isDesktopOnly": true
+}

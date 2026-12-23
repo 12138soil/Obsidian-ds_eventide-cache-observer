@@ -1,0 +1,21 @@
+{
+  "name": "eventide-cache-observer",
+  "version": "0.2.1",
+  "description": "Observe DeepSeek context-cache hits from Eventide Quill through a local gateway.",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "build": "node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs",
+    "typecheck": "tsc --noEmit --allowJs --checkJs false",
+    "test:core": "node tests/analyze.test.mjs && node tests/gateway.test.mjs"
+  },
+  "keywords": ["obsidian", "eventide-quill", "deepseek", "context-cache"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.15.17",
+    "esbuild": "0.25.5",
+    "obsidian": "latest",
+    "typescript": "^5.8.3"
+  }
+}
