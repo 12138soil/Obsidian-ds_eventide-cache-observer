@@ -1,10 +1,9 @@
 # Eventide Cache Observer
 
-一个 **Obsidian 桌面插件**：在 Obsidian 内运行本机 `OpenAI-compatible` 观测网关，让 Eventide Quill 的 DeepSeek 请求经过它，采集 Context Cache 命中，并定位每轮第一个发生变化的前缀消息。
+一个 **Obsidian 桌面插件**：在 Obsidian 内运行`OpenAI-compatible` 观测网关，让 Eventide Quill 的 DeepSeek 请求经过它，采集 Context Cache 命中，并定位每轮第一个发生变化的前缀消息。
 
 它只观测和转发，**不修改 prompt、不重排消息、不代替 Eventide 修复缓存问题**。DSH 不是运行时依赖。
 
-![Eventide Cache Observer 仪表盘](docs/dashboard.png)
 
 ## 功能
 
@@ -134,8 +133,6 @@ npm run build
 node tests/analyze.test.mjs
 node tests/gateway.test.mjs
 ```
-
-本实现使用从 **dsh-obsidian-plugin** 下载的官方 Obsidian 插件模板、开发规范和离线冒烟 harness。该 DSH 插件最新 0.9.2 的 peer 依赖要求与本机运行的 DSH `0.3.0-rc.4` 不兼容，因此没有授予版本豁免，也没有把它装入 DSH profile；只使用其模板/harness 作为开发参考。
 
 详细验证记录见 [docs/VERIFICATION.md](docs/VERIFICATION.md)。截图来自真实 Obsidian 1.16.2 的隔离测试实例，上游使用本地 mock；图中的 84% 等数字是 mock usage，不是对真实 DeepSeek 的性能承诺。
 
